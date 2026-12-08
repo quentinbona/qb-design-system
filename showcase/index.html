@@ -1,0 +1,133 @@
+<!doctype html>
+<html lang="en" data-qb-theme="light">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="theme-color" content="#f3f0e8" />
+    <meta name="description" content="QB Design System components, foundations, and layout examples." />
+    <title>QB Design System — Showcase</title>
+    <link rel="stylesheet" href="../dist/qb-design-system.css" />
+    <style>
+      .showcase { padding-block: var(--qb-space-8); }
+      .showcase section { display: grid; gap: var(--qb-space-4); }
+      .showcase section + section { margin-top: var(--qb-space-10); }
+      .showcase__swatches { display: grid; grid-template-columns: repeat(4, 1fr); gap: var(--qb-space-2); }
+      .showcase__swatch { min-height: 4rem; display: flex; align-items: end; padding: var(--qb-space-2); border: 1px solid var(--qb-border); font: 0.7rem var(--qb-font-mono); }
+      .showcase__quote { padding: var(--qb-space-6); border-left: 2px solid var(--qb-accent); background: var(--qb-surface); font: 500 var(--qb-text-xl) / 1.35 var(--qb-font-serif); }
+      .showcase__theme { display: flex; align-items: center; gap: var(--qb-space-3); }
+      @media (max-width: 600px) { .showcase__swatches { grid-template-columns: repeat(2, 1fr); } }
+    </style>
+  </head>
+  <body>
+    <div class="qb-container showcase">
+      <nav class="qb-nav" aria-label="Main navigation">
+        <a class="qb-nav__brand" href="#top">QB / Design System</a>
+        <ul class="qb-nav__links">
+          <li><a href="#foundations" aria-current="page">Foundations</a></li>
+          <li><a href="#components">Components</a></li>
+          <li><a href="#data">Data</a></li>
+        </ul>
+      </nav>
+
+      <header class="qb-page-header" id="top">
+        <div class="qb-page-header__copy">
+          <span class="qb-eyebrow">01 / Interface foundations</span>
+          <h1>Clarity, with a little character.</h1>
+          <p class="qb-muted">A quiet editorial foundation for considered products, dashboards, and tools.</p>
+        </div>
+        <span class="qb-status qb-status--success">Ready to use</span>
+      </header>
+
+      <main>
+        <section class="qb-section" id="foundations" aria-labelledby="foundations-title">
+          <div class="qb-stack">
+            <div>
+              <span class="qb-eyebrow">Color / 01</span>
+              <h2 id="foundations-title">Warm neutrals. Measured accents.</h2>
+            </div>
+            <div class="showcase__swatches" aria-label="Core color palette">
+              <div class="showcase__swatch" style="background:var(--qb-background)">Paper / background</div>
+              <div class="showcase__swatch" style="background:var(--qb-surface)">Soft / surface</div>
+              <div class="showcase__swatch" style="background:var(--qb-text);color:var(--qb-surface)">Ink / text</div>
+              <div class="showcase__swatch" style="background:var(--qb-accent);color:#fffaf5">Wine / accent</div>
+            </div>
+            <blockquote class="showcase__quote">“Design is the silent ambassador of your brand.”</blockquote>
+            <div class="showcase__theme">
+              <span class="qb-label">Theme example</span>
+              <span class="qb-badge" data-qb-background="muted">Muted surface</span>
+              <span class="qb-badge" data-qb-background="wine">Wine accent</span>
+            </div>
+          </div>
+        </section>
+
+        <section class="qb-section" id="components" aria-labelledby="components-title">
+          <div class="qb-stack">
+            <div>
+              <span class="qb-eyebrow">Components / 02</span>
+              <h2 id="components-title">A useful starting point.</h2>
+            </div>
+            <div class="qb-card">
+              <div class="qb-card__header">
+                <div>
+                  <h3 class="qb-card__title">Project overview</h3>
+                  <p class="qb-card__description">Thoughtful defaults for everyday product surfaces.</p>
+                </div>
+                <span class="qb-status qb-status--success">On track</span>
+              </div>
+              <div class="qb-cluster">
+                <button class="qb-button qb-button--primary" type="button">Create project</button>
+                <button class="qb-button" type="button">View details</button>
+                <button class="qb-button qb-button--quiet" type="button">More options</button>
+                <button class="qb-button" type="button" disabled>Unavailable</button>
+              </div>
+            </div>
+            <form class="qb-card" action="#" method="get">
+              <div class="qb-grid qb-grid--2">
+                <label class="qb-field">
+                  <span class="qb-field__label">Project name</span>
+                  <input class="qb-input" name="project" placeholder="e.g. Field notes" />
+                  <span class="qb-field__hint">A short name teammates will recognize.</span>
+                </label>
+                <label class="qb-field">
+                  <span class="qb-field__label">Status</span>
+                  <select class="qb-select" name="status">
+                    <option>In progress</option>
+                    <option>Planned</option>
+                    <option>Complete</option>
+                  </select>
+                </label>
+              </div>
+              <p style="margin-top:var(--qb-space-5)">
+                <label class="qb-check"><input type="checkbox" name="updates" /> <span>Send me project updates</span></label>
+              </p>
+            </form>
+          </div>
+        </section>
+
+        <section class="qb-section" id="data" aria-labelledby="data-title">
+          <div class="qb-stack">
+            <div>
+              <span class="qb-eyebrow">Application layout / 03</span>
+              <h2 id="data-title">Structured, readable data.</h2>
+            </div>
+            <div class="qb-table-wrap">
+              <table class="qb-table">
+                <caption class="qb-sr-only">Recent design system updates</caption>
+                <thead><tr><th scope="col">Component</th><th scope="col">Status</th><th scope="col">Updated</th></tr></thead>
+                <tbody>
+                  <tr><td>Buttons and controls</td><td><span class="qb-status qb-status--success">Stable</span></td><td>Today</td></tr>
+                  <tr><td>Dashboard layout</td><td><span class="qb-status qb-status--warning">Review</span></td><td>Yesterday</td></tr>
+                  <tr><td>Form fields</td><td><span class="qb-status">Planned</span></td><td>Next week</td></tr>
+                </tbody>
+              </table>
+            </div>
+            <p class="qb-alert qb-alert--info" role="note">Keyboard focus is visible throughout. Try tabbing through the page.</p>
+          </div>
+        </section>
+      </main>
+      <footer class="qb-muted qb-mono" style="padding-block:var(--qb-space-6);border-top:1px solid var(--qb-border)">
+        QB DESIGN SYSTEM / MIT LICENSE
+      </footer>
+    </div>
+  </body>
+</html>

@@ -1,0 +1,31 @@
+{
+  "name": "qb-design-system",
+  "version": "1.0.0",
+  "description": "A lightweight, framework-independent design system for warm editorial interfaces.",
+  "license": "MIT",
+  "type": "module",
+  "engines": {
+    "node": ">=18"
+  },
+  "files": [
+    "src/",
+    "dist/",
+    "scripts/vendor-css.mjs",
+    "README.md",
+    "DESIGN.md",
+    "COMPONENTS.md",
+    "INTEGRATION.md",
+    "LICENSE"
+  ],
+  "style": "dist/qb-design-system.css",
+  "exports": {
+    ".": "./dist/qb-design-system.css",
+    "./src/*": "./src/*",
+    "./dist/*": "./dist/*"
+  },
+  "scripts": {
+    "build": "node scripts/build.mjs",
+    "check": "node scripts/check.mjs",
+    "test": "npm run build && npm run check"
+  }
+}

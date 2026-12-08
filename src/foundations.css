@@ -1,0 +1,158 @@
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html {
+  min-width: 320px;
+  scroll-behavior: smooth;
+  scroll-padding-top: var(--qb-space-8);
+  background: var(--qb-background);
+}
+
+body {
+  min-width: 320px;
+  min-height: 100vh;
+  margin: 0;
+  background: var(--qb-background);
+  color: var(--qb-text);
+  font: 400 var(--qb-text-base) / var(--qb-leading-normal) var(--qb-font-sans);
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+}
+
+img,
+svg,
+video {
+  display: block;
+  max-width: 100%;
+}
+
+button,
+input,
+select,
+textarea {
+  color: inherit;
+  font: inherit;
+}
+
+button,
+select,
+input[type="checkbox"],
+input[type="radio"] {
+  cursor: pointer;
+}
+
+a {
+  color: inherit;
+  text-underline-offset: 0.2em;
+  transition: color var(--qb-motion-fast) var(--qb-motion-ease);
+}
+
+a:hover {
+  color: var(--qb-accent);
+}
+
+:where(a, button, input, select, textarea, summary, [tabindex]):focus-visible {
+  outline: 2px solid var(--qb-focus);
+  outline-offset: 3px;
+}
+
+::selection {
+  background: var(--qb-accent-soft);
+  color: var(--qb-text);
+}
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+  margin: 0;
+  font-family: var(--qb-font-serif);
+  font-weight: 500;
+  line-height: var(--qb-leading-tight);
+}
+
+h1 {
+  font-size: var(--qb-text-3xl);
+  letter-spacing: -0.035em;
+}
+
+h2 {
+  font-size: var(--qb-text-2xl);
+  letter-spacing: -0.02em;
+}
+
+h3 {
+  font-size: var(--qb-text-xl);
+}
+
+p {
+  margin: 0;
+}
+
+code,
+kbd,
+pre,
+samp {
+  font-family: var(--qb-font-mono);
+}
+
+code,
+kbd {
+  font-size: 0.9em;
+}
+
+hr {
+  height: 1px;
+  margin: var(--qb-space-8) 0;
+  border: 0;
+  background: var(--qb-border);
+}
+
+[hidden] {
+  display: none !important;
+}
+
+.qb-sr-only {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  white-space: nowrap;
+  border: 0;
+}
+
+.qb-eyebrow,
+.qb-label,
+.qb-mono {
+  font-family: var(--qb-font-mono);
+  letter-spacing: var(--qb-tracking-label);
+}
+
+.qb-eyebrow {
+  color: var(--qb-accent);
+  font-size: var(--qb-text-xs);
+  text-transform: uppercase;
+}
+
+.qb-muted {
+  color: var(--qb-text-muted);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    scroll-behavior: auto !important;
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
